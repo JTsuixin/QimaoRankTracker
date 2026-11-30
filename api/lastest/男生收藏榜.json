@@ -1,7 +1,7 @@
 {
   "type": "男生收藏榜",
-  "date": "2026-11-29",
-  "prev_date": "2026-11-28",
+  "date": "2026-11-30",
+  "prev_date": "2026-11-29",
   "category": {
     "name": "男生收藏榜",
     "trend": {
@@ -9,20 +9,10 @@
       "dropped_count": 0,
       "new_books": [],
       "dropped_books": [],
-      "top_risers": [
-        {
-          "title": "全球灾变之末日游戏",
-          "change": "+1"
-        }
-      ],
-      "top_fallers": [
-        {
-          "title": "原来我是世外高人",
-          "change": "-1"
-        }
-      ],
+      "top_risers": [],
+      "top_fallers": [],
       "reads_growth": [],
-      "summary": "《全球灾变之末日游戏》排名上升+1位。"
+      "summary": "榜单无明显变动。"
     },
     "books": [
       {
@@ -34,8 +24,8 @@
         "url": "https://www.qimao.com/shuku/195958/",
         "category": "都市 都市高武",
         "status": "连载中",
-        "word_count": "943.62万字",
-        "updated_at": "2026-11-28 23:47:33",
+        "word_count": "944.03万字",
+        "updated_at": "2026-11-29 23:11:32",
         "rank_tag": "蝉联榜首"
       },
       {
@@ -155,8 +145,8 @@
         "url": "https://www.qimao.com/shuku/149769/",
         "category": "玄幻奇幻 东方玄幻",
         "status": "连载中",
-        "word_count": "1420.93万字",
-        "updated_at": "2026-11-28 23:57:35"
+        "word_count": "1421.39万字",
+        "updated_at": "2026-11-29 21:57:36"
       },
       {
         "title": "吞噬古帝",
@@ -167,8 +157,8 @@
         "url": "https://www.qimao.com/shuku/213092/",
         "category": "玄幻奇幻 东方玄幻",
         "status": "连载中",
-        "word_count": "1456.34万字",
-        "updated_at": "2026-11-29 09:27:45"
+        "word_count": "1457.09万字",
+        "updated_at": "2026-11-30 10:51:48"
       },
       {
         "title": "我能采集万物",
@@ -197,7 +187,7 @@
       {
         "title": "全球灾变之末日游戏",
         "author": "我爱吃猫片",
-        "reads": "1名",
+        "reads": "未知",
         "intro": "【2026年最火末日神作】\n如果仁慈和善良不能拯救世人。\n那么这一次，我选择杀戮。\n我于死亡中重生，亦如烈日下的罪恶。\n-----------\n新书《末日剑神：我震惊全球》已在快看漫画上线，感兴趣的兄弟可以搜漫画名在线观看。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/77/230791_360x480.jpg?time=1638497797",
         "url": "https://www.qimao.com/shuku/219542/",
@@ -209,15 +199,14 @@
       {
         "title": "原来我是世外高人",
         "author": "葡萄",
-        "reads": "1名",
+        "reads": "未知",
         "intro": "《王牌对王牌》推荐！\n李九道穿越修行世界，没修行资质只能当个凡人。\n无可奈何之下他只能认命，没事钓钓鱼，写写字，作作画。\n殊不知\n那个时不时过来找他讨鱼吃的小猫咪，其实本体是一头白虎，为一代妖帝。\n那个跟他比拼书法的白发老头，乃是一位上古大能。\n那个每天求着让他画一幅人像图的绝世丽人，乃是一位红尘仙。\n李九道懵了。\n“原来我是世外高人？”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/69/204641_360x480.jpg?time=1638355192",
         "url": "https://www.qimao.com/shuku/198189/",
         "category": "玄幻奇幻 东方玄幻",
         "status": "已完结",
         "word_count": "353.11万字",
-        "updated_at": "2022-12-04 00:05:11",
-        "change": "down"
+        "updated_at": "2022-12-04 00:05:11"
       },
       {
         "title": "神级进化动物杀手团",
@@ -240,8 +229,8 @@
         "url": "https://www.qimao.com/shuku/1761978/",
         "category": "玄幻奇幻 东方玄幻",
         "status": "连载中",
-        "word_count": "813.56万字",
-        "updated_at": "2026-11-28 21:47:23"
+        "word_count": "814.27万字",
+        "updated_at": "2026-11-29 22:07:23"
       },
       {
         "title": "舔狗反派只想苟，女主不按套路走！",
@@ -252,8 +241,8 @@
         "url": "https://www.qimao.com/shuku/1710753/",
         "category": "都市 都市高手",
         "status": "连载中",
-        "word_count": "661.81万字",
-        "updated_at": "2026-11-28 21:12:20"
+        "word_count": "662.24万字",
+        "updated_at": "2026-11-29 21:31:20"
       },
       {
         "title": "进化之从蚂蚁开始",
@@ -277,20 +266,10 @@
         "dropped_count": 0,
         "new_books": [],
         "dropped_books": [],
-        "top_risers": [
-          {
-            "title": "全球灾变之末日游戏",
-            "change": "+1"
-          }
-        ],
-        "top_fallers": [
-          {
-            "title": "原来我是世外高人",
-            "change": "-1"
-          }
-        ],
+        "top_risers": [],
+        "top_fallers": [],
         "reads_growth": [],
-        "summary": "《全球灾变之末日游戏》排名上升+1位。"
+        "summary": "榜单无明显变动。"
       },
       "books": [
         {
@@ -302,8 +281,8 @@
           "url": "https://www.qimao.com/shuku/195958/",
           "category": "都市 都市高武",
           "status": "连载中",
-          "word_count": "943.62万字",
-          "updated_at": "2026-11-28 23:47:33",
+          "word_count": "944.03万字",
+          "updated_at": "2026-11-29 23:11:32",
           "rank_tag": "蝉联榜首"
         },
         {
@@ -423,8 +402,8 @@
           "url": "https://www.qimao.com/shuku/149769/",
           "category": "玄幻奇幻 东方玄幻",
           "status": "连载中",
-          "word_count": "1420.93万字",
-          "updated_at": "2026-11-28 23:57:35"
+          "word_count": "1421.39万字",
+          "updated_at": "2026-11-29 21:57:36"
         },
         {
           "title": "吞噬古帝",
@@ -435,8 +414,8 @@
           "url": "https://www.qimao.com/shuku/213092/",
           "category": "玄幻奇幻 东方玄幻",
           "status": "连载中",
-          "word_count": "1456.34万字",
-          "updated_at": "2026-11-29 09:27:45"
+          "word_count": "1457.09万字",
+          "updated_at": "2026-11-30 10:51:48"
         },
         {
           "title": "我能采集万物",
@@ -465,7 +444,7 @@
         {
           "title": "全球灾变之末日游戏",
           "author": "我爱吃猫片",
-          "reads": "1名",
+          "reads": "未知",
           "intro": "【2026年最火末日神作】\n如果仁慈和善良不能拯救世人。\n那么这一次，我选择杀戮。\n我于死亡中重生，亦如烈日下的罪恶。\n-----------\n新书《末日剑神：我震惊全球》已在快看漫画上线，感兴趣的兄弟可以搜漫画名在线观看。",
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/77/230791_360x480.jpg?time=1638497797",
           "url": "https://www.qimao.com/shuku/219542/",
@@ -477,15 +456,14 @@
         {
           "title": "原来我是世外高人",
           "author": "葡萄",
-          "reads": "1名",
+          "reads": "未知",
           "intro": "《王牌对王牌》推荐！\n李九道穿越修行世界，没修行资质只能当个凡人。\n无可奈何之下他只能认命，没事钓钓鱼，写写字，作作画。\n殊不知\n那个时不时过来找他讨鱼吃的小猫咪，其实本体是一头白虎，为一代妖帝。\n那个跟他比拼书法的白发老头，乃是一位上古大能。\n那个每天求着让他画一幅人像图的绝世丽人，乃是一位红尘仙。\n李九道懵了。\n“原来我是世外高人？”",
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/69/204641_360x480.jpg?time=1638355192",
           "url": "https://www.qimao.com/shuku/198189/",
           "category": "玄幻奇幻 东方玄幻",
           "status": "已完结",
           "word_count": "353.11万字",
-          "updated_at": "2022-12-04 00:05:11",
-          "change": "down"
+          "updated_at": "2022-12-04 00:05:11"
         },
         {
           "title": "神级进化动物杀手团",
@@ -508,8 +486,8 @@
           "url": "https://www.qimao.com/shuku/1761978/",
           "category": "玄幻奇幻 东方玄幻",
           "status": "连载中",
-          "word_count": "813.56万字",
-          "updated_at": "2026-11-28 21:47:23"
+          "word_count": "814.27万字",
+          "updated_at": "2026-11-29 22:07:23"
         },
         {
           "title": "舔狗反派只想苟，女主不按套路走！",
@@ -520,8 +498,8 @@
           "url": "https://www.qimao.com/shuku/1710753/",
           "category": "都市 都市高手",
           "status": "连载中",
-          "word_count": "661.81万字",
-          "updated_at": "2026-11-28 21:12:20"
+          "word_count": "662.24万字",
+          "updated_at": "2026-11-29 21:31:20"
         },
         {
           "title": "进化之从蚂蚁开始",
