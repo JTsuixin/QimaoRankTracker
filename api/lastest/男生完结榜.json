@@ -1,35 +1,32 @@
 {
   "type": "男生完结榜",
-  "date": "2026-12-01",
-  "prev_date": "2026-11-30",
+  "date": "2026-12-02",
+  "prev_date": "2026-12-01",
   "category": {
     "name": "男生完结榜",
     "trend": {
-      "new_count": 2,
-      "dropped_count": 2,
-      "new_books": [
-        "炼神鼎",
-        "我在都市修了个野仙"
-      ],
-      "dropped_books": [
+      "new_count": 0,
+      "dropped_count": 0,
+      "new_books": [],
+      "dropped_books": [],
+      "top_risers": [
         {
-          "title": "帝国皇太子，老子不干了！",
-          "intro": "穿越大乾当太子，却摊上个偏心父皇，只爱那嫔妃生的皇子！自己立下多大功劳，都被视而不见！\n看着他们联合朝中人整自己，秦明怒了，帝国皇太子？老子不干了！\n远离京城，他带兵入岭南，发展工业！武装军队！提振经"
+          "title": "炼神鼎",
+          "change": "+2"
         },
         {
-          "title": "我的岳父是崇祯",
-          "intro": "一个现代军校生周世显重生大明，成为大明最后一个驸马。\n凭一己之力建立了一支近代铁军，保江山，驱鞑虏。\n饮马天山之巅，垂钓贝加尔湖，所到之处，皆为汉土。"
+          "title": "我在都市修了个野仙",
+          "change": "+2"
         }
       ],
-      "top_risers": [],
       "top_fallers": [
         {
-          "title": "全球灾变之末日游戏",
-          "change": "-3"
+          "title": "武逆九千界",
+          "change": "-1"
         },
         {
-          "title": "刚抽中SSS级天赋，你跟我说游戏停服",
-          "change": "-3"
+          "title": "无敌六皇子",
+          "change": "-1"
         },
         {
           "title": "镇天神医",
@@ -38,25 +35,25 @@
       ],
       "reads_growth": [
         {
-          "title": "逍遥四公子",
+          "title": "炼神鼎",
           "growth": "+1.5万"
         },
         {
-          "title": "荒古武神",
-          "growth": "+1.1万"
+          "title": "我在都市修了个野仙",
+          "growth": "+1.2万"
         },
         {
-          "title": "葬天神帝",
-          "growth": "+1.1万"
+          "title": "小司机的美女总裁老婆",
+          "growth": "-1000"
         }
       ],
-      "summary": "新增2本上榜；2本掉出（《帝国皇太子，老子不干了！》、《我的岳父是崇祯》）；《逍遥四公子》热度+1.5万。"
+      "summary": "《炼神鼎》排名上升+2位；《炼神鼎》热度+1.5万。"
     },
     "books": [
       {
         "title": "逍遥四公子",
         "author": "修果",
-        "reads": "43.9万",
+        "reads": "43.6万",
         "intro": "网剧《逍遥四公子》原著改编，腾讯独播。\r\n短剧《逍遥四公子》原著，已上线。\r\n又名《阁下不讲道理，在下也略懂拳脚》《逍遥小郎君》《极品四公子》\r\n宁宸穿越到了一个历史中从未出现过的朝代，本想一心搞钱，做个快乐逍遥的富家翁，三妻四妾，安度余生...可结果一不小心声名鹊起，名动大玄皇朝。\r\n少年扬刀，诛奸臣，平四夷，南征北战，再回首已是‘封狼居胥’，名动天下！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/520/1558519_360x480.jpg?time=1719540912",
         "url": "https://www.qimao.com/shuku/1809361/",
@@ -64,31 +61,34 @@
         "status": "已完结",
         "word_count": "635.11万字",
         "updated_at": "2026-10-23 07:02:23",
+        "change": "down",
         "rank_tag": "蝉联榜首"
       },
       {
         "title": "荒古武神",
         "author": "化十",
-        "reads": "28.8万",
+        "reads": "28.3万",
         "intro": "武灵被夺，修为被废，意外获得荒古秘境，从而脚踏凡域，刀破古神域……一代古武神，刀之所向，无人可敌。神挡杀神！魔阻斩魔！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/74/219850_360x480.jpg?time=1638350404",
         "url": "https://www.qimao.com/shuku/216404/",
         "category": "玄幻奇幻 东方玄幻",
         "status": "已完结",
         "word_count": "864.16万字",
-        "updated_at": "2026-04-22 00:17:41"
+        "updated_at": "2026-04-22 00:17:41",
+        "change": "down"
       },
       {
         "title": "葬天神帝",
         "author": "我爱弹棉花",
-        "reads": "27.7万",
+        "reads": "27.4万",
         "intro": "少年苏尘，被抽取天龙血脉，毁去丹田，送往北荒城叶家，成为叶家的赘婿。\n万念俱灰之际，融合了母亲留下的葬天古戒，成为葬天古戒之主，修葬天神功，悟绝世神通，从此走上了一条横扫万界天骄的无敌之路。\n若这天地不公，我便埋葬诸天！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/71/212005_360x480.jpg?time=1638353695",
         "url": "https://www.qimao.com/shuku/213697/",
         "category": "玄幻奇幻 东方玄幻",
         "status": "已完结",
         "word_count": "1007.28万字",
-        "updated_at": "2026-10-01 20:51:29"
+        "updated_at": "2026-10-01 20:51:29",
+        "change": "down"
       },
       {
         "title": "极道剑尊",
@@ -105,87 +105,92 @@
       {
         "title": "师叔，你的法宝太不正经了",
         "author": "李别浪",
-        "reads": "19.8万",
+        "reads": "19.6万",
         "intro": "新书《凡人修仙：我画的宝物都能成真》火热开坑中\r\n当了半辈子道士的李寒舟中了彩票，本以为能走上人生巅峰，谁知却穿越到了一个道门没落的世界。\r\n还成了一个三流道观的代理宗主。\r\n李寒舟猜测只要飞升就能回到地球，奈何自身资质太差，只能寄希望于弟子身上。\r\n李寒舟：江湖险恶，我给你们炼制点法宝丹药，帮助你们修炼。\r\n大弟子：师叔，摄魂铃本应动人心神，怎么你的摄魂铃让魔门集体肚子疼？\r\n二弟子：师叔，七宝葫芦不是应该只收敌人兵器吗！？\r\n三弟子：师叔，你炼制的神力丹号称吃了以一敌四，真精准啊，真只能打四个，少一个人都打不过！\r\n李寒舟：真奇怪，我是按照说明书炼制的呀！\r\n众弟子：师叔，别炼了，我们带你飞升吧，人间没脸待了。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/598/1793590_360x480.jpg?time=1747289297",
         "url": "https://www.qimao.com/shuku/1867139/",
         "category": "武侠仙侠 幻想修真",
         "status": "已完结",
         "word_count": "453.23万字",
-        "updated_at": "2026-11-03 21:21:19"
+        "updated_at": "2026-11-03 21:21:19",
+        "change": "down"
       },
       {
         "title": "男人野性",
         "author": "月下冰河",
-        "reads": "18.3万",
+        "reads": "18.1万",
         "intro": "又名：《我单身后，富婆姐姐圈蠢蠢欲动》《金鳞》\r\n周扬遭女友背叛后，果断分手。\r\n没想到的是，他单身后，人生竟突然开挂。\r\n各路年轻富婆，各种类型的女强人，各色女神，都在命运的安排下，来到他的身边。\r\n她们成为周扬坚强的后盾，助他一步步踏上巅峰。\r\n曾经背叛我的，嘲笑我的，在这一刻，通通跪地膜拜。\r\n我叫周扬，我终将为王。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/810/2429111_360x480.jpg?time=1757065054",
         "url": "https://www.qimao.com/shuku/2023697/",
         "category": "都市 商战职场",
         "status": "已完结",
         "word_count": "224.49万字",
-        "updated_at": "2026-11-06 00:27:08"
+        "updated_at": "2026-11-06 00:27:08",
+        "change": "down"
       },
       {
         "title": "小司机的美女总裁老婆",
         "author": "最爱老板娘",
-        "reads": "10.8万",
+        "reads": "10.7万",
         "intro": "月薪六千的专属小司机张成做梦都没想到，老板死后，26岁的绝色老板娘就带着百亿财富嫁给了他……\r\n————————————————————\r\n新书《鉴宝：我能从文物中提取技能》，已经在七猫上传。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/860/2577837_360x480.jpg?time=1756131016",
         "url": "https://www.qimao.com/shuku/2052700/",
         "category": "都市 都市高武",
         "status": "已完结",
         "word_count": "201.22万字",
-        "updated_at": "2026-04-02 18:35:10"
+        "updated_at": "2026-04-02 18:35:10",
+        "change": "down"
       },
       {
         "title": "玲珑塔",
         "author": "一丝凉意",
-        "reads": "9.9万",
+        "reads": "9.7万",
         "intro": "【女帝+多女主+剑道+无敌暴爽+快节奏】\n“林尘，你可愿与我结为道侣？”\n“我拒绝！”\n少年林尘惨遭红颜背刺，武魂被废，机缘巧合之下开启神秘小塔，进入塔内世界，结识绝美女帝！\n却没想到女帝凶猛，予取予求，林尘被迫沦为炉鼎！\n绝望之际，林尘觉醒至尊神龙武魂，收获绝世神剑，从此逆天改命，剑武双修，万界独尊！一剑在手，任你漫天仙魔，我自一剑斩之！\n原书名《剑武独尊》",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/464/1391957_360x480.jpg?time=1734693379",
         "url": "https://www.qimao.com/shuku/1754203/",
         "category": "玄幻奇幻 东方玄幻",
         "status": "已完结",
         "word_count": "701.84万字",
-        "updated_at": "2026-08-31 16:32:19"
-      },
-      {
-        "title": "武逆九千界",
-        "author": "虚尘",
-        "reads": "9.2万",
-        "intro": "镇龙塔降世，少年炼化九大龙帝，修万古不败龙体，斩诸天神魔帝尊，神挡杀神，佛挡杀佛，无敌九千界！",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/72/214711_360x480.jpg?time=1638353151",
-        "url": "https://www.qimao.com/shuku/215086/",
-        "category": "玄幻奇幻 东方玄幻",
-        "status": "已完结",
-        "word_count": "1396.84万字",
-        "updated_at": "2026-10-31 21:36:37"
-      },
-      {
-        "title": "无敌六皇子",
-        "author": "梁山老鬼",
-        "reads": "8.1万",
-        "intro": "新书《天命纨绔》已经上传，《你好种地少年2》推荐的爆款权谋爽文\r\n云铮穿越成大乾王朝六皇子，不夺嫡，不宫斗，只想安心搞军权当老六！军权在手，天下我有！\r\n文帝：老六，你那几哥哥越来不像话了，借父皇十万兵马收拾他们！\r\n太子：老弟，有话好好说，别带着兵马回来吓你哥啊！\r\n大臣：六殿下，你觉得微臣那小女儿怎么样？",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/463/1386980_360x480.jpg?time=1697014079",
-        "url": "https://www.qimao.com/shuku/1747899/",
-        "category": "历史 架空历史",
-        "status": "已完结",
-        "word_count": "350.25万字",
-        "updated_at": "2025-03-03 00:03:29"
+        "updated_at": "2026-08-31 16:32:19",
+        "change": "down"
       },
       {
         "title": "炼神鼎",
         "author": "秋月梧桐",
-        "reads": "8.0万",
+        "reads": "9.5万",
         "intro": "“秦玄，我要你助我修行！”\r\n“要多久？”\r\n“不会很久，三百年就行！”\r\n女帝自上界降临，要与下界少年秦玄双修。\r\n少年秦玄虽极力反抗，终沦为女帝炉鼎整整三百年！\r\n绝望之际，女帝以星辰为骨，混沌为肉，为秦玄重塑无敌之身，自此少年鱼飞龙门，鲸吞天地！\r\n“我有一尊炼神鼎，可炼妖、炼仙，熔炼乾坤万物！”",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/554/1661549_360x480.jpg?time=1741244455",
         "url": "https://www.qimao.com/shuku/1850695/",
         "category": "玄幻奇幻 东方玄幻",
         "status": "已完结",
         "word_count": "664.62万字",
-        "updated_at": "2026-11-30 02:32:23",
-        "rank_tag": "最新上榜"
+        "updated_at": "2026-11-30 02:32:23"
+      },
+      {
+        "title": "武逆九千界",
+        "author": "虚尘",
+        "reads": "8.9万",
+        "intro": "镇龙塔降世，少年炼化九大龙帝，修万古不败龙体，斩诸天神魔帝尊，神挡杀神，佛挡杀佛，无敌九千界！",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/72/214711_360x480.jpg?time=1638353151",
+        "url": "https://www.qimao.com/shuku/215086/",
+        "category": "玄幻奇幻 东方玄幻",
+        "status": "已完结",
+        "word_count": "1396.84万字",
+        "updated_at": "2026-10-31 21:36:37",
+        "change": "down"
+      },
+      {
+        "title": "无敌六皇子",
+        "author": "梁山老鬼",
+        "reads": "8.0万",
+        "intro": "新书《天命纨绔》已经上传，《你好种地少年2》推荐的爆款权谋爽文\r\n云铮穿越成大乾王朝六皇子，不夺嫡，不宫斗，只想安心搞军权当老六！军权在手，天下我有！\r\n文帝：老六，你那几哥哥越来不像话了，借父皇十万兵马收拾他们！\r\n太子：老弟，有话好好说，别带着兵马回来吓你哥啊！\r\n大臣：六殿下，你觉得微臣那小女儿怎么样？",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/463/1386980_360x480.jpg?time=1697014079",
+        "url": "https://www.qimao.com/shuku/1747899/",
+        "category": "历史 架空历史",
+        "status": "已完结",
+        "word_count": "350.25万字",
+        "updated_at": "2025-03-03 00:03:29",
+        "change": "down"
       },
       {
         "title": "打到北极圈了，你让我继承皇位？",
@@ -209,12 +214,13 @@
         "category": "奇闻异事 奇门秘术",
         "status": "已完结",
         "word_count": "243.5万字",
-        "updated_at": "2021-10-12 11:14:06"
+        "updated_at": "2021-10-12 11:14:06",
+        "change": "down"
       },
       {
         "title": "全球灾变之末日游戏",
         "author": "我爱吃猫片",
-        "reads": "7.0万",
+        "reads": "6.6万",
         "intro": "【2026年最火末日神作】\n如果仁慈和善良不能拯救世人。\n那么这一次，我选择杀戮。\n我于死亡中重生，亦如烈日下的罪恶。\n-----------\n新书《末日剑神：我震惊全球》已在快看漫画上线，感兴趣的兄弟可以搜漫画名在线观看。",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/77/230791_360x480.jpg?time=1638497797",
         "url": "https://www.qimao.com/shuku/219542/",
@@ -225,65 +231,68 @@
         "change": "down"
       },
       {
-        "title": "镇天神医",
-        "author": "五杯咖啡",
-        "reads": "6.6万",
-        "intro": "《镇天神医》短剧已上线！够燃，够爽，够嗨皮！\r\n三年前，萧逸因嗜杀成性，被师父禁足不周山；\r\n三年后，他携九封婚书下山，寻神秘身世，找十大神器，醒掌天下权，醉卧美人膝！\r\n他，修仙强者，任你武力多强，都一剑可杀！\r\n他，医术逆天，阎王让你三更死，他能留你到五更！",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/173/517384_360x480.jpg?time=1701050600",
-        "url": "https://www.qimao.com/shuku/1675640/",
-        "category": "都市 都市高武",
-        "status": "已完结",
-        "word_count": "543.03万字",
-        "updated_at": "2025-12-15 11:18:20"
-      },
-      {
-        "title": "天命纨绔",
-        "author": "梁山老鬼",
-        "reads": "6.0万",
-        "intro": "秦遇穿越大宁王朝，却因一记猴子偷桃而得罪冷血嗜杀的女帝。\r\n从此，女帝成为了他挥之不去的梦魇。\r\n直到有一天，他意外发现了自己与女帝痛觉相通的秘密。\r\n秦遇“桀桀”怪笑：陛下，从今往后，攻守易势了！",
-        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3280/9839805_360x480.jpg?time=1772734262",
-        "url": "https://www.qimao.com/shuku/9839805/",
-        "category": "历史 架空历史",
-        "status": "已完结",
-        "word_count": "210.44万字",
-        "updated_at": "2026-11-08 00:07:18"
-      },
-      {
         "title": "我在都市修了个野仙",
         "author": "大温柔",
-        "reads": "5.4万",
+        "reads": "6.6万",
         "intro": "（新书：都市纯阳野仙，欢迎小伙伴们的支持）林子东遭女友背叛，侥幸得到修仙传承，他幻想中的修仙是小说中那般神挡杀神佛挡杀佛，逍遥世间，怎么到了自己这里全是美人关？",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/907/2718192_360x480.jpg?time=1770139124",
         "url": "https://www.qimao.com/shuku/2078908/",
         "category": "都市 都市高武",
         "status": "已完结",
         "word_count": "309.56万字",
-        "updated_at": "2026-11-30 06:12:12",
-        "rank_tag": "最新上榜"
+        "updated_at": "2026-11-30 06:12:12"
+      },
+      {
+        "title": "镇天神医",
+        "author": "五杯咖啡",
+        "reads": "6.5万",
+        "intro": "《镇天神医》短剧已上线！够燃，够爽，够嗨皮！\r\n三年前，萧逸因嗜杀成性，被师父禁足不周山；\r\n三年后，他携九封婚书下山，寻神秘身世，找十大神器，醒掌天下权，醉卧美人膝！\r\n他，修仙强者，任你武力多强，都一剑可杀！\r\n他，医术逆天，阎王让你三更死，他能留你到五更！",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/173/517384_360x480.jpg?time=1701050600",
+        "url": "https://www.qimao.com/shuku/1675640/",
+        "category": "都市 都市高武",
+        "status": "已完结",
+        "word_count": "543.03万字",
+        "updated_at": "2025-12-15 11:18:20",
+        "change": "down"
+      },
+      {
+        "title": "天命纨绔",
+        "author": "梁山老鬼",
+        "reads": "5.8万",
+        "intro": "秦遇穿越大宁王朝，却因一记猴子偷桃而得罪冷血嗜杀的女帝。\r\n从此，女帝成为了他挥之不去的梦魇。\r\n直到有一天，他意外发现了自己与女帝痛觉相通的秘密。\r\n秦遇“桀桀”怪笑：陛下，从今往后，攻守易势了！",
+        "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3280/9839805_360x480.jpg?time=1772734262",
+        "url": "https://www.qimao.com/shuku/9839805/",
+        "category": "历史 架空历史",
+        "status": "已完结",
+        "word_count": "210.44万字",
+        "updated_at": "2026-11-08 00:07:18",
+        "change": "down"
       },
       {
         "title": "警报！龙国出现SSS级修仙者！",
         "author": "紫枫",
-        "reads": "5.4万",
+        "reads": "5.2万",
         "intro": "原名《狂仙出狱》\n三年前，陈凡为了保护妹妹不得已出手伤人，锒铛入狱，却因祸得福拜仙道至尊为师，从此命运的齿轮开始转动……\n三年后，他是SSS级监狱人人敬畏的少尊！看着受尽欺凌的妹妹，命悬一线的养父，身处险境的未婚妻，陈凡誓要以八尺之躯，为他们撑起一片天！",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/522/1565527_360x480.jpg?time=1747072818",
         "url": "https://www.qimao.com/shuku/1812053/",
         "category": "都市 都市高武",
         "status": "已完结",
         "word_count": "503.43万字",
-        "updated_at": "2026-10-01 00:02:31"
+        "updated_at": "2026-10-01 00:02:31",
+        "change": "down"
       },
       {
         "title": "刚抽中SSS级天赋，你跟我说游戏停服",
         "author": "吃猫的鱼仔",
-        "reads": "5.3万",
+        "reads": "5.2万",
         "intro": "云澈穿越到了游戏世界，还成了秦王府的赘婿。\r\n可他的命运似乎仅限于成为秦大小姐修炼双修之法的牺牲品。\r\n濒临死亡之际，天赋神来之手显威，云澈幸运获得了对方的双修之法。\r\n一夜之间，云澈修为突飞猛进，成为大元帝国所有男人羡慕嫉妒恨的焦点。\r\n对着秦王爷施展神来之手，抓取成功，恭喜获得上品身法，飞絮飘步。\r\n对着小姨子施展神来之手，抓取成功，恭喜获得中品防具，冰丝锦绣衣。\r\n对着秦女魔施展神来之手，抓取成功，恭喜获得100点经验。\r\n对着毒灵花施展神来之手，抓取成功，恭喜获得5点毒抗。\r\n对着巨灵龟施展神来之手，抓取成功，恭喜获得500点耐力。\r\n对着NPC老爷爷施展神来之手，抓取成功，恭喜获得转职卷轴（唯一）。\r\n云澈满脸狂喜，不用做任务就能成功转职，这比躺平还爽啊！\r\n某日，云澈偶然遇到了同班同学，他这才得知，原来是地球疯了，带着全人类融入到了妖魔与邪修肆虐的神武世界，艰难苟活。\r\n他只不过是比其他人早来那么一年时间而已......",
         "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/822/2463092_360x480.jpg?time=1761124724",
         "url": "https://www.qimao.com/shuku/2027749/",
         "category": "玄幻奇幻 异世大陆",
         "status": "已完结",
         "word_count": "236.82万字",
-        "updated_at": "2026-09-06 08:21:09"
+        "updated_at": "2026-09-06 08:21:09",
+        "change": "down"
       },
       {
         "title": "网游之全服公敌",
@@ -295,7 +304,8 @@
         "category": "游戏 虚拟网游",
         "status": "已完结",
         "word_count": "174.8万字",
-        "updated_at": "2023-01-31 17:46:06"
+        "updated_at": "2023-01-31 17:46:06",
+        "change": "down"
       }
     ]
   },
@@ -303,31 +313,28 @@
     {
       "name": "男生完结榜",
       "trend": {
-        "new_count": 2,
-        "dropped_count": 2,
-        "new_books": [
-          "炼神鼎",
-          "我在都市修了个野仙"
-        ],
-        "dropped_books": [
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [
           {
-            "title": "帝国皇太子，老子不干了！",
-            "intro": "穿越大乾当太子，却摊上个偏心父皇，只爱那嫔妃生的皇子！自己立下多大功劳，都被视而不见！\n看着他们联合朝中人整自己，秦明怒了，帝国皇太子？老子不干了！\n远离京城，他带兵入岭南，发展工业！武装军队！提振经"
+            "title": "炼神鼎",
+            "change": "+2"
           },
           {
-            "title": "我的岳父是崇祯",
-            "intro": "一个现代军校生周世显重生大明，成为大明最后一个驸马。\n凭一己之力建立了一支近代铁军，保江山，驱鞑虏。\n饮马天山之巅，垂钓贝加尔湖，所到之处，皆为汉土。"
+            "title": "我在都市修了个野仙",
+            "change": "+2"
           }
         ],
-        "top_risers": [],
         "top_fallers": [
           {
-            "title": "全球灾变之末日游戏",
-            "change": "-3"
+            "title": "武逆九千界",
+            "change": "-1"
           },
           {
-            "title": "刚抽中SSS级天赋，你跟我说游戏停服",
-            "change": "-3"
+            "title": "无敌六皇子",
+            "change": "-1"
           },
           {
             "title": "镇天神医",
@@ -336,25 +343,25 @@
         ],
         "reads_growth": [
           {
-            "title": "逍遥四公子",
+            "title": "炼神鼎",
             "growth": "+1.5万"
           },
           {
-            "title": "荒古武神",
-            "growth": "+1.1万"
+            "title": "我在都市修了个野仙",
+            "growth": "+1.2万"
           },
           {
-            "title": "葬天神帝",
-            "growth": "+1.1万"
+            "title": "小司机的美女总裁老婆",
+            "growth": "-1000"
           }
         ],
-        "summary": "新增2本上榜；2本掉出（《帝国皇太子，老子不干了！》、《我的岳父是崇祯》）；《逍遥四公子》热度+1.5万。"
+        "summary": "《炼神鼎》排名上升+2位；《炼神鼎》热度+1.5万。"
       },
       "books": [
         {
           "title": "逍遥四公子",
           "author": "修果",
-          "reads": "43.9万",
+          "reads": "43.6万",
           "intro": "网剧《逍遥四公子》原著改编，腾讯独播。\r\n短剧《逍遥四公子》原著，已上线。\r\n又名《阁下不讲道理，在下也略懂拳脚》《逍遥小郎君》《极品四公子》\r\n宁宸穿越到了一个历史中从未出现过的朝代，本想一心搞钱，做个快乐逍遥的富家翁，三妻四妾，安度余生...可结果一不小心声名鹊起，名动大玄皇朝。\r\n少年扬刀，诛奸臣，平四夷，南征北战，再回首已是‘封狼居胥’，名动天下！",
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/520/1558519_360x480.jpg?time=1719540912",
           "url": "https://www.qimao.com/shuku/1809361/",
@@ -362,31 +369,34 @@
           "status": "已完结",
           "word_count": "635.11万字",
           "updated_at": "2026-10-23 07:02:23",
+          "change": "down",
           "rank_tag": "蝉联榜首"
         },
         {
           "title": "荒古武神",
           "author": "化十",
-          "reads": "28.8万",
+          "reads": "28.3万",
           "intro": "武灵被夺，修为被废，意外获得荒古秘境，从而脚踏凡域，刀破古神域……一代古武神，刀之所向，无人可敌。神挡杀神！魔阻斩魔！",
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/74/219850_360x480.jpg?time=1638350404",
           "url": "https://www.qimao.com/shuku/216404/",
           "category": "玄幻奇幻 东方玄幻",
           "status": "已完结",
           "word_count": "864.16万字",
-          "updated_at": "2026-04-22 00:17:41"
+          "updated_at": "2026-04-22 00:17:41",
+          "change": "down"
         },
         {
           "title": "葬天神帝",
           "author": "我爱弹棉花",
-          "reads": "27.7万",
+          "reads": "27.4万",
           "intro": "少年苏尘，被抽取天龙血脉，毁去丹田，送往北荒城叶家，成为叶家的赘婿。\n万念俱灰之际，融合了母亲留下的葬天古戒，成为葬天古戒之主，修葬天神功，悟绝世神通，从此走上了一条横扫万界天骄的无敌之路。\n若这天地不公，我便埋葬诸天！",
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/71/212005_360x480.jpg?time=1638353695",
           "url": "https://www.qimao.com/shuku/213697/",
           "category": "玄幻奇幻 东方玄幻",
           "status": "已完结",
           "word_count": "1007.28万字",
-          "updated_at": "2026-10-01 20:51:29"
+          "updated_at": "2026-10-01 20:51:29",
+          "change": "down"
         },
         {
           "title": "极道剑尊",
@@ -403,87 +413,92 @@
         {
           "title": "师叔，你的法宝太不正经了",
           "author": "李别浪",
-          "reads": "19.8万",
+          "reads": "19.6万",
           "intro": "新书《凡人修仙：我画的宝物都能成真》火热开坑中\r\n当了半辈子道士的李寒舟中了彩票，本以为能走上人生巅峰，谁知却穿越到了一个道门没落的世界。\r\n还成了一个三流道观的代理宗主。\r\n李寒舟猜测只要飞升就能回到地球，奈何自身资质太差，只能寄希望于弟子身上。\r\n李寒舟：江湖险恶，我给你们炼制点法宝丹药，帮助你们修炼。\r\n大弟子：师叔，摄魂铃本应动人心神，怎么你的摄魂铃让魔门集体肚子疼？\r\n二弟子：师叔，七宝葫芦不是应该只收敌人兵器吗！？\r\n三弟子：师叔，你炼制的神力丹号称吃了以一敌四，真精准啊，真只能打四个，少一个人都打不过！\r\n李寒舟：真奇怪，我是按照说明书炼制的呀！\r\n众弟子：师叔，别炼了，我们带你飞升吧，人间没脸待了。",
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/598/1793590_360x480.jpg?time=1747289297",
           "url": "https://www.qimao.com/shuku/1867139/",
           "category": "武侠仙侠 幻想修真",
           "status": "已完结",
           "word_count": "453.23万字",
-          "updated_at": "2026-11-03 21:21:19"
+          "updated_at": "2026-11-03 21:21:19",
+          "change": "down"
         },
         {
           "title": "男人野性",
           "author": "月下冰河",
-          "reads": "18.3万",
+          "reads": "18.1万",
           "intro": "又名：《我单身后，富婆姐姐圈蠢蠢欲动》《金鳞》\r\n周扬遭女友背叛后，果断分手。\r\n没想到的是，他单身后，人生竟突然开挂。\r\n各路年轻富婆，各种类型的女强人，各色女神，都在命运的安排下，来到他的身边。\r\n她们成为周扬坚强的后盾，助他一步步踏上巅峰。\r\n曾经背叛我的，嘲笑我的，在这一刻，通通跪地膜拜。\r\n我叫周扬，我终将为王。",
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/810/2429111_360x480.jpg?time=1757065054",
           "url": "https://www.qimao.com/shuku/2023697/",
           "category": "都市 商战职场",
           "status": "已完结",
           "word_count": "224.49万字",
-          "updated_at": "2026-11-06 00:27:08"
+          "updated_at": "2026-11-06 00:27:08",
+          "change": "down"
         },
         {
           "title": "小司机的美女总裁老婆",
           "author": "最爱老板娘",
-          "reads": "10.8万",
+          "reads": "10.7万",
           "intro": "月薪六千的专属小司机张成做梦都没想到，老板死后，26岁的绝色老板娘就带着百亿财富嫁给了他……\r\n————————————————————\r\n新书《鉴宝：我能从文物中提取技能》，已经在七猫上传。",
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/860/2577837_360x480.jpg?time=1756131016",
           "url": "https://www.qimao.com/shuku/2052700/",
           "category": "都市 都市高武",
           "status": "已完结",
           "word_count": "201.22万字",
-          "updated_at": "2026-04-02 18:35:10"
+          "updated_at": "2026-04-02 18:35:10",
+          "change": "down"
         },
         {
           "title": "玲珑塔",
           "author": "一丝凉意",
-          "reads": "9.9万",
+          "reads": "9.7万",
           "intro": "【女帝+多女主+剑道+无敌暴爽+快节奏】\n“林尘，你可愿与我结为道侣？”\n“我拒绝！”\n少年林尘惨遭红颜背刺，武魂被废，机缘巧合之下开启神秘小塔，进入塔内世界，结识绝美女帝！\n却没想到女帝凶猛，予取予求，林尘被迫沦为炉鼎！\n绝望之际，林尘觉醒至尊神龙武魂，收获绝世神剑，从此逆天改命，剑武双修，万界独尊！一剑在手，任你漫天仙魔，我自一剑斩之！\n原书名《剑武独尊》",
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/464/1391957_360x480.jpg?time=1734693379",
           "url": "https://www.qimao.com/shuku/1754203/",
           "category": "玄幻奇幻 东方玄幻",
           "status": "已完结",
           "word_count": "701.84万字",
-          "updated_at": "2026-08-31 16:32:19"
-        },
-        {
-          "title": "武逆九千界",
-          "author": "虚尘",
-          "reads": "9.2万",
-          "intro": "镇龙塔降世，少年炼化九大龙帝，修万古不败龙体，斩诸天神魔帝尊，神挡杀神，佛挡杀佛，无敌九千界！",
-          "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/72/214711_360x480.jpg?time=1638353151",
-          "url": "https://www.qimao.com/shuku/215086/",
-          "category": "玄幻奇幻 东方玄幻",
-          "status": "已完结",
-          "word_count": "1396.84万字",
-          "updated_at": "2026-10-31 21:36:37"
-        },
-        {
-          "title": "无敌六皇子",
-          "author": "梁山老鬼",
-          "reads": "8.1万",
-          "intro": "新书《天命纨绔》已经上传，《你好种地少年2》推荐的爆款权谋爽文\r\n云铮穿越成大乾王朝六皇子，不夺嫡，不宫斗，只想安心搞军权当老六！军权在手，天下我有！\r\n文帝：老六，你那几哥哥越来不像话了，借父皇十万兵马收拾他们！\r\n太子：老弟，有话好好说，别带着兵马回来吓你哥啊！\r\n大臣：六殿下，你觉得微臣那小女儿怎么样？",
-          "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/463/1386980_360x480.jpg?time=1697014079",
-          "url": "https://www.qimao.com/shuku/1747899/",
-          "category": "历史 架空历史",
-          "status": "已完结",
-          "word_count": "350.25万字",
-          "updated_at": "2025-03-03 00:03:29"
+          "updated_at": "2026-08-31 16:32:19",
+          "change": "down"
         },
         {
           "title": "炼神鼎",
           "author": "秋月梧桐",
-          "reads": "8.0万",
+          "reads": "9.5万",
           "intro": "“秦玄，我要你助我修行！”\r\n“要多久？”\r\n“不会很久，三百年就行！”\r\n女帝自上界降临，要与下界少年秦玄双修。\r\n少年秦玄虽极力反抗，终沦为女帝炉鼎整整三百年！\r\n绝望之际，女帝以星辰为骨，混沌为肉，为秦玄重塑无敌之身，自此少年鱼飞龙门，鲸吞天地！\r\n“我有一尊炼神鼎，可炼妖、炼仙，熔炼乾坤万物！”",
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/554/1661549_360x480.jpg?time=1741244455",
           "url": "https://www.qimao.com/shuku/1850695/",
           "category": "玄幻奇幻 东方玄幻",
           "status": "已完结",
           "word_count": "664.62万字",
-          "updated_at": "2026-11-30 02:32:23",
-          "rank_tag": "最新上榜"
+          "updated_at": "2026-11-30 02:32:23"
+        },
+        {
+          "title": "武逆九千界",
+          "author": "虚尘",
+          "reads": "8.9万",
+          "intro": "镇龙塔降世，少年炼化九大龙帝，修万古不败龙体，斩诸天神魔帝尊，神挡杀神，佛挡杀佛，无敌九千界！",
+          "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/72/214711_360x480.jpg?time=1638353151",
+          "url": "https://www.qimao.com/shuku/215086/",
+          "category": "玄幻奇幻 东方玄幻",
+          "status": "已完结",
+          "word_count": "1396.84万字",
+          "updated_at": "2026-10-31 21:36:37",
+          "change": "down"
+        },
+        {
+          "title": "无敌六皇子",
+          "author": "梁山老鬼",
+          "reads": "8.0万",
+          "intro": "新书《天命纨绔》已经上传，《你好种地少年2》推荐的爆款权谋爽文\r\n云铮穿越成大乾王朝六皇子，不夺嫡，不宫斗，只想安心搞军权当老六！军权在手，天下我有！\r\n文帝：老六，你那几哥哥越来不像话了，借父皇十万兵马收拾他们！\r\n太子：老弟，有话好好说，别带着兵马回来吓你哥啊！\r\n大臣：六殿下，你觉得微臣那小女儿怎么样？",
+          "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/463/1386980_360x480.jpg?time=1697014079",
+          "url": "https://www.qimao.com/shuku/1747899/",
+          "category": "历史 架空历史",
+          "status": "已完结",
+          "word_count": "350.25万字",
+          "updated_at": "2025-03-03 00:03:29",
+          "change": "down"
         },
         {
           "title": "打到北极圈了，你让我继承皇位？",
@@ -507,12 +522,13 @@
           "category": "奇闻异事 奇门秘术",
           "status": "已完结",
           "word_count": "243.5万字",
-          "updated_at": "2021-10-12 11:14:06"
+          "updated_at": "2021-10-12 11:14:06",
+          "change": "down"
         },
         {
           "title": "全球灾变之末日游戏",
           "author": "我爱吃猫片",
-          "reads": "7.0万",
+          "reads": "6.6万",
           "intro": "【2026年最火末日神作】\n如果仁慈和善良不能拯救世人。\n那么这一次，我选择杀戮。\n我于死亡中重生，亦如烈日下的罪恶。\n-----------\n新书《末日剑神：我震惊全球》已在快看漫画上线，感兴趣的兄弟可以搜漫画名在线观看。",
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/77/230791_360x480.jpg?time=1638497797",
           "url": "https://www.qimao.com/shuku/219542/",
@@ -523,65 +539,68 @@
           "change": "down"
         },
         {
-          "title": "镇天神医",
-          "author": "五杯咖啡",
-          "reads": "6.6万",
-          "intro": "《镇天神医》短剧已上线！够燃，够爽，够嗨皮！\r\n三年前，萧逸因嗜杀成性，被师父禁足不周山；\r\n三年后，他携九封婚书下山，寻神秘身世，找十大神器，醒掌天下权，醉卧美人膝！\r\n他，修仙强者，任你武力多强，都一剑可杀！\r\n他，医术逆天，阎王让你三更死，他能留你到五更！",
-          "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/173/517384_360x480.jpg?time=1701050600",
-          "url": "https://www.qimao.com/shuku/1675640/",
-          "category": "都市 都市高武",
-          "status": "已完结",
-          "word_count": "543.03万字",
-          "updated_at": "2025-12-15 11:18:20"
-        },
-        {
-          "title": "天命纨绔",
-          "author": "梁山老鬼",
-          "reads": "6.0万",
-          "intro": "秦遇穿越大宁王朝，却因一记猴子偷桃而得罪冷血嗜杀的女帝。\r\n从此，女帝成为了他挥之不去的梦魇。\r\n直到有一天，他意外发现了自己与女帝痛觉相通的秘密。\r\n秦遇“桀桀”怪笑：陛下，从今往后，攻守易势了！",
-          "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3280/9839805_360x480.jpg?time=1772734262",
-          "url": "https://www.qimao.com/shuku/9839805/",
-          "category": "历史 架空历史",
-          "status": "已完结",
-          "word_count": "210.44万字",
-          "updated_at": "2026-11-08 00:07:18"
-        },
-        {
           "title": "我在都市修了个野仙",
           "author": "大温柔",
-          "reads": "5.4万",
+          "reads": "6.6万",
           "intro": "（新书：都市纯阳野仙，欢迎小伙伴们的支持）林子东遭女友背叛，侥幸得到修仙传承，他幻想中的修仙是小说中那般神挡杀神佛挡杀佛，逍遥世间，怎么到了自己这里全是美人关？",
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/907/2718192_360x480.jpg?time=1770139124",
           "url": "https://www.qimao.com/shuku/2078908/",
           "category": "都市 都市高武",
           "status": "已完结",
           "word_count": "309.56万字",
-          "updated_at": "2026-11-30 06:12:12",
-          "rank_tag": "最新上榜"
+          "updated_at": "2026-11-30 06:12:12"
+        },
+        {
+          "title": "镇天神医",
+          "author": "五杯咖啡",
+          "reads": "6.5万",
+          "intro": "《镇天神医》短剧已上线！够燃，够爽，够嗨皮！\r\n三年前，萧逸因嗜杀成性，被师父禁足不周山；\r\n三年后，他携九封婚书下山，寻神秘身世，找十大神器，醒掌天下权，醉卧美人膝！\r\n他，修仙强者，任你武力多强，都一剑可杀！\r\n他，医术逆天，阎王让你三更死，他能留你到五更！",
+          "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/173/517384_360x480.jpg?time=1701050600",
+          "url": "https://www.qimao.com/shuku/1675640/",
+          "category": "都市 都市高武",
+          "status": "已完结",
+          "word_count": "543.03万字",
+          "updated_at": "2025-12-15 11:18:20",
+          "change": "down"
+        },
+        {
+          "title": "天命纨绔",
+          "author": "梁山老鬼",
+          "reads": "5.8万",
+          "intro": "秦遇穿越大宁王朝，却因一记猴子偷桃而得罪冷血嗜杀的女帝。\r\n从此，女帝成为了他挥之不去的梦魇。\r\n直到有一天，他意外发现了自己与女帝痛觉相通的秘密。\r\n秦遇“桀桀”怪笑：陛下，从今往后，攻守易势了！",
+          "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/3280/9839805_360x480.jpg?time=1772734262",
+          "url": "https://www.qimao.com/shuku/9839805/",
+          "category": "历史 架空历史",
+          "status": "已完结",
+          "word_count": "210.44万字",
+          "updated_at": "2026-11-08 00:07:18",
+          "change": "down"
         },
         {
           "title": "警报！龙国出现SSS级修仙者！",
           "author": "紫枫",
-          "reads": "5.4万",
+          "reads": "5.2万",
           "intro": "原名《狂仙出狱》\n三年前，陈凡为了保护妹妹不得已出手伤人，锒铛入狱，却因祸得福拜仙道至尊为师，从此命运的齿轮开始转动……\n三年后，他是SSS级监狱人人敬畏的少尊！看着受尽欺凌的妹妹，命悬一线的养父，身处险境的未婚妻，陈凡誓要以八尺之躯，为他们撑起一片天！",
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/522/1565527_360x480.jpg?time=1747072818",
           "url": "https://www.qimao.com/shuku/1812053/",
           "category": "都市 都市高武",
           "status": "已完结",
           "word_count": "503.43万字",
-          "updated_at": "2026-10-01 00:02:31"
+          "updated_at": "2026-10-01 00:02:31",
+          "change": "down"
         },
         {
           "title": "刚抽中SSS级天赋，你跟我说游戏停服",
           "author": "吃猫的鱼仔",
-          "reads": "5.3万",
+          "reads": "5.2万",
           "intro": "云澈穿越到了游戏世界，还成了秦王府的赘婿。\r\n可他的命运似乎仅限于成为秦大小姐修炼双修之法的牺牲品。\r\n濒临死亡之际，天赋神来之手显威，云澈幸运获得了对方的双修之法。\r\n一夜之间，云澈修为突飞猛进，成为大元帝国所有男人羡慕嫉妒恨的焦点。\r\n对着秦王爷施展神来之手，抓取成功，恭喜获得上品身法，飞絮飘步。\r\n对着小姨子施展神来之手，抓取成功，恭喜获得中品防具，冰丝锦绣衣。\r\n对着秦女魔施展神来之手，抓取成功，恭喜获得100点经验。\r\n对着毒灵花施展神来之手，抓取成功，恭喜获得5点毒抗。\r\n对着巨灵龟施展神来之手，抓取成功，恭喜获得500点耐力。\r\n对着NPC老爷爷施展神来之手，抓取成功，恭喜获得转职卷轴（唯一）。\r\n云澈满脸狂喜，不用做任务就能成功转职，这比躺平还爽啊！\r\n某日，云澈偶然遇到了同班同学，他这才得知，原来是地球疯了，带着全人类融入到了妖魔与邪修肆虐的神武世界，艰难苟活。\r\n他只不过是比其他人早来那么一年时间而已......",
           "cover": "https://cdn.qimao.com/bookimg/zww/upload/readerCover/822/2463092_360x480.jpg?time=1761124724",
           "url": "https://www.qimao.com/shuku/2027749/",
           "category": "玄幻奇幻 异世大陆",
           "status": "已完结",
           "word_count": "236.82万字",
-          "updated_at": "2026-09-06 08:21:09"
+          "updated_at": "2026-09-06 08:21:09",
+          "change": "down"
         },
         {
           "title": "网游之全服公敌",
@@ -593,7 +612,8 @@
           "category": "游戏 虚拟网游",
           "status": "已完结",
           "word_count": "174.8万字",
-          "updated_at": "2023-01-31 17:46:06"
+          "updated_at": "2023-01-31 17:46:06",
+          "change": "down"
         }
       ]
     }
