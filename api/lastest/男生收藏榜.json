@@ -1,7 +1,7 @@
 {
   "type": "男生收藏榜",
-  "date": "2026-12-12",
-  "prev_date": "2026-12-11",
+  "date": "2026-12-13",
+  "prev_date": "2026-12-12",
   "category": {
     "name": "男生收藏榜",
     "trend": {
@@ -24,8 +24,8 @@
         "url": "https://www.qimao.com/shuku/195958/",
         "category": "都市 都市高武",
         "status": "连载中",
-        "word_count": "948.95万字",
-        "updated_at": "2026-12-11 21:27:34",
+        "word_count": "949.15万字",
+        "updated_at": "2026-12-13 00:02:40",
         "rank_tag": "蝉联榜首"
       },
       {
@@ -145,8 +145,8 @@
         "url": "https://www.qimao.com/shuku/149769/",
         "category": "玄幻奇幻 东方玄幻",
         "status": "连载中",
-        "word_count": "1427.19万字",
-        "updated_at": "2026-12-12 00:21:38"
+        "word_count": "1427.66万字",
+        "updated_at": "2026-12-12 23:52:34"
       },
       {
         "title": "吞噬古帝",
@@ -157,8 +157,8 @@
         "url": "https://www.qimao.com/shuku/213092/",
         "category": "玄幻奇幻 东方玄幻",
         "status": "连载中",
-        "word_count": "1466.13万字",
-        "updated_at": "2026-12-12 08:47:47"
+        "word_count": "1466.88万字",
+        "updated_at": "2026-12-13 08:47:48"
       },
       {
         "title": "我能采集万物",
@@ -281,8 +281,8 @@
           "url": "https://www.qimao.com/shuku/195958/",
           "category": "都市 都市高武",
           "status": "连载中",
-          "word_count": "948.95万字",
-          "updated_at": "2026-12-11 21:27:34",
+          "word_count": "949.15万字",
+          "updated_at": "2026-12-13 00:02:40",
           "rank_tag": "蝉联榜首"
         },
         {
@@ -402,8 +402,8 @@
           "url": "https://www.qimao.com/shuku/149769/",
           "category": "玄幻奇幻 东方玄幻",
           "status": "连载中",
-          "word_count": "1427.19万字",
-          "updated_at": "2026-12-12 00:21:38"
+          "word_count": "1427.66万字",
+          "updated_at": "2026-12-12 23:52:34"
         },
         {
           "title": "吞噬古帝",
@@ -414,8 +414,8 @@
           "url": "https://www.qimao.com/shuku/213092/",
           "category": "玄幻奇幻 东方玄幻",
           "status": "连载中",
-          "word_count": "1466.13万字",
-          "updated_at": "2026-12-12 08:47:47"
+          "word_count": "1466.88万字",
+          "updated_at": "2026-12-13 08:47:48"
         },
         {
           "title": "我能采集万物",
