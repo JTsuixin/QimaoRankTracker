@@ -1,0 +1,323 @@
+{
+  "date": "2026-12-24",
+  "prev_date": "2026-12-23",
+  "trends": {
+    "男生新书榜": {
+      "new_count": 0,
+      "dropped_count": 0,
+      "new_books": [],
+      "dropped_books": [],
+      "top_risers": [
+        {
+          "title": "妻为夫纲三百条？真当本圣子舔狗呀！",
+          "change": "+3"
+        },
+        {
+          "title": "人在边荒，永远比高冷女帝高六个境界",
+          "change": "+2"
+        },
+        {
+          "title": "南下往事：江湖风云二十年",
+          "change": "+2"
+        }
+      ],
+      "top_fallers": [
+        {
+          "title": "游戏入侵，从冒充原住民开始",
+          "change": "-2"
+        },
+        {
+          "title": "边关第一杀神",
+          "change": "-2"
+        },
+        {
+          "title": "重生70：断亲入赘，三枪轰出万元户",
+          "change": "-1"
+        }
+      ],
+      "reads_growth": [
+        {
+          "title": "我医武双绝，体内有尊神农鼎",
+          "growth": "+9000"
+        },
+        {
+          "title": "人在边荒，永远比高冷女帝高六个境界",
+          "growth": "+6000"
+        },
+        {
+          "title": "高高在上不给碰，我换亲你哭什么",
+          "growth": "+3000"
+        }
+      ],
+      "summary": "《妻为夫纲三百条？真当本圣子舔狗呀！》排名上升+3位；《我医武双绝，体内有尊神农鼎》热度+9000。"
+    },
+    "男生大热榜": {
+      "new_count": 0,
+      "dropped_count": 0,
+      "new_books": [],
+      "dropped_books": [],
+      "top_risers": [
+        {
+          "title": "九阴九阳",
+          "change": "+2"
+        },
+        {
+          "title": "葬神棺",
+          "change": "+1"
+        },
+        {
+          "title": "大周第一武夫",
+          "change": "+1"
+        }
+      ],
+      "top_fallers": [
+        {
+          "title": "夫人在上！",
+          "change": "-1"
+        },
+        {
+          "title": "吞噬九重天",
+          "change": "-1"
+        },
+        {
+          "title": "荒古武神",
+          "change": "-1"
+        }
+      ],
+      "reads_growth": [
+        {
+          "title": "九阴九阳",
+          "growth": "+1.9万"
+        },
+        {
+          "title": "警报！真龙出狱！",
+          "growth": "+1.4万"
+        },
+        {
+          "title": "桃花劫",
+          "growth": "+1.3万"
+        }
+      ],
+      "summary": "《九阴九阳》排名上升+2位；《九阴九阳》热度+1.9万。"
+    },
+    "男生完结榜": {
+      "new_count": 0,
+      "dropped_count": 0,
+      "new_books": [],
+      "dropped_books": [],
+      "top_risers": [
+        {
+          "title": "我率秦军三百万，为秦续命万万年",
+          "change": "+2"
+        },
+        {
+          "title": "男人野性",
+          "change": "+1"
+        }
+      ],
+      "top_fallers": [
+        {
+          "title": "妙手大仙医",
+          "change": "-1"
+        },
+        {
+          "title": "让你当炉做鼎，你炼阴阳证大道？",
+          "change": "-1"
+        },
+        {
+          "title": "无敌六皇子",
+          "change": "-1"
+        }
+      ],
+      "reads_growth": [
+        {
+          "title": "男人野性",
+          "growth": "+5000"
+        },
+        {
+          "title": "葬天神帝",
+          "growth": "+4000"
+        },
+        {
+          "title": "全球灾变之末日游戏",
+          "growth": "+4000"
+        }
+      ],
+      "summary": "《我率秦军三百万，为秦续命万万年》排名上升+2位；《男人野性》热度+5000。"
+    },
+    "男生收藏榜": {
+      "new_count": 0,
+      "dropped_count": 0,
+      "new_books": [],
+      "dropped_books": [],
+      "top_risers": [],
+      "top_fallers": [],
+      "reads_growth": [],
+      "summary": "榜单无明显变动。"
+    },
+    "女生新书榜": {
+      "new_count": 1,
+      "dropped_count": 1,
+      "new_books": [
+        "再哄一下就答应你"
+      ],
+      "dropped_books": [
+        {
+          "title": "小宫女好孕，勾绝嗣帝王夺凤位",
+          "intro": "【宫斗+好孕绝嗣+真假千金+后期独宠+女主清醒】\r\n夏初禾曾是永宁公府的嫡长女。\r\n然作为赘婿的父亲狼子野心，不仅让白月光母女冒名她与母亲的身份，还想要杀人灭口，永绝后患。\r\n夏初禾九死一生，才知那假"
+        }
+      ],
+      "top_risers": [
+        {
+          "title": "半婚，贪欢",
+          "change": "+2"
+        },
+        {
+          "title": "凤惊巢",
+          "change": "+1"
+        },
+        {
+          "title": "霍总别跪了，你老婆在参加国宴",
+          "change": "+1"
+        }
+      ],
+      "top_fallers": [
+        {
+          "title": "离婚才一年，霍总他怎么跪求复婚了？",
+          "change": "-2"
+        },
+        {
+          "title": "深吻，太太要离婚，陆总失控越界",
+          "change": "-1"
+        },
+        {
+          "title": "世子妃掐指一算，全京城百无禁忌",
+          "change": "-1"
+        }
+      ],
+      "reads_growth": [
+        {
+          "title": "八零媳妇太勾人，裴教授每天都在破防",
+          "growth": "+2.2万"
+        },
+        {
+          "title": "凤惊巢",
+          "growth": "+1.9万"
+        },
+        {
+          "title": "半婚，贪欢",
+          "growth": "+6000"
+        }
+      ],
+      "summary": "新增1本上榜；1本掉出（《小宫女好孕，勾绝嗣帝王夺凤位》）；《半婚，贪欢》排名上升+2位；《八零媳妇太勾人，裴教授每天都在破防》热度+2.2万。"
+    },
+    "女生大热榜": {
+      "new_count": 0,
+      "dropped_count": 0,
+      "new_books": [],
+      "dropped_books": [],
+      "top_risers": [
+        {
+          "title": "离婚夜，被顶级大佬困在臂弯里越界",
+          "change": "+2"
+        },
+        {
+          "title": "抢我婚约嫁太子？我携孕肚嫁皇帝",
+          "change": "+2"
+        },
+        {
+          "title": "皇叔借点功德，王妃把符画猛了",
+          "change": "+1"
+        }
+      ],
+      "top_fallers": [
+        {
+          "title": "离婚后她惊艳了世界",
+          "change": "-1"
+        },
+        {
+          "title": "大佬十代单传，我为他一胎生四宝",
+          "change": "-1"
+        },
+        {
+          "title": "朱门春闺",
+          "change": "-1"
+        }
+      ],
+      "reads_growth": [
+        {
+          "title": "皇叔借点功德，王妃把符画猛了",
+          "growth": "+3.7万"
+        },
+        {
+          "title": "离婚夜，被顶级大佬困在臂弯里越界",
+          "growth": "+3.1万"
+        },
+        {
+          "title": "封总，太太想跟你离婚很久了",
+          "growth": "+3.0万"
+        }
+      ],
+      "summary": "《离婚夜，被顶级大佬困在臂弯里越界》排名上升+2位；《皇叔借点功德，王妃把符画猛了》热度+3.7万。"
+    },
+    "女生完结榜": {
+      "new_count": 0,
+      "dropped_count": 0,
+      "new_books": [],
+      "dropped_books": [],
+      "top_risers": [
+        {
+          "title": "分手六年，贺律师又沦陷了",
+          "change": "+2"
+        },
+        {
+          "title": "随母改嫁旺新家，重生嫡女嘎嘎乱杀",
+          "change": "+2"
+        },
+        {
+          "title": "小娇媳要随军，禁欲指挥官心慌慌",
+          "change": "+2"
+        }
+      ],
+      "top_fallers": [
+        {
+          "title": "去父留子后才知，前夫爱的人竟是我",
+          "change": "-3"
+        },
+        {
+          "title": "形婚两年不同房，改嫁大佬被宠坏",
+          "change": "-2"
+        },
+        {
+          "title": "第一凤女",
+          "change": "-2"
+        }
+      ],
+      "reads_growth": [
+        {
+          "title": "第五年重逢，驰先生再度失控",
+          "growth": "+1.3万"
+        },
+        {
+          "title": "分手六年，贺律师又沦陷了",
+          "growth": "+9000"
+        },
+        {
+          "title": "飒美小神医虐渣忙，随军误撩首长被疯宠",
+          "growth": "+8000"
+        }
+      ],
+      "summary": "《分手六年，贺律师又沦陷了》排名上升+2位；《第五年重逢，驰先生再度失控》热度+1.3万。"
+    },
+    "女生收藏榜": {
+      "new_count": 0,
+      "dropped_count": 0,
+      "new_books": [],
+      "dropped_books": [],
+      "top_risers": [],
+      "top_fallers": [],
+      "reads_growth": [],
+      "summary": "榜单无明显变动。"
+    }
+  }
+}
