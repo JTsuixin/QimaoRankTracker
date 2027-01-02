@@ -1,20 +1,36 @@
 {
-  "date": "2027-01-01",
-  "prev_date": "2026-12-31",
+  "date": "2027-01-02",
+  "prev_date": "2027-01-01",
   "periods": {
     "7": {
       "period": "近 7 日",
       "source": "rule",
-      "summary": "近 7 日里，男生榜单、女生榜单 的阅读增长更强，具体分类以 男生大热榜、女生新书榜、女生大热榜 的新增热度更集中；新书题材上 穿越、重生、甜宠、长生、豪门、总裁 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
-      "fallback_summary": "近 7 日里，男生榜单、女生榜单 的阅读增长更强，具体分类以 男生大热榜、女生新书榜、女生大热榜 的新增热度更集中；新书题材上 穿越、重生、甜宠、长生、豪门、总裁 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
+      "summary": "近 7 日里，女生榜单、男生榜单 的阅读增长更强，具体分类以 男生大热榜、女生大热榜、女生新书榜 的新增热度更集中；新书题材上 重生、甜宠、穿越、追妻、长生、豪门 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
+      "fallback_summary": "近 7 日里，女生榜单、男生榜单 的阅读增长更强，具体分类以 男生大热榜、女生大热榜、女生新书榜 的新增热度更集中；新书题材上 重生、甜宠、穿越、追妻、长生、豪门 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
       "hot_genres": [
         {
-          "name": "男生榜单",
-          "score": 1085000,
-          "new_count": 17,
-          "dropped_count": 17,
+          "name": "女生榜单",
+          "score": 1165000,
+          "new_count": 22,
+          "dropped_count": 22,
           "read_count": 63,
-          "read_growth_total": 1085000.0,
+          "read_growth_total": 1165000.0,
+          "active_days": 21,
+          "lead_category": "女生大热榜",
+          "categories": [
+            "女生新书榜",
+            "女生大热榜",
+            "女生完结榜",
+            "女生收藏榜"
+          ]
+        },
+        {
+          "name": "男生榜单",
+          "score": 1014000,
+          "new_count": 21,
+          "dropped_count": 21,
+          "read_count": 63,
+          "read_growth_total": 1014000.0,
           "active_days": 21,
           "lead_category": "男生大热榜",
           "categories": [
@@ -23,103 +39,112 @@
             "男生完结榜",
             "男生收藏榜"
           ]
-        },
-        {
-          "name": "女生榜单",
-          "score": 914000,
-          "new_count": 20,
-          "dropped_count": 20,
-          "read_count": 63,
-          "read_growth_total": 914000.0,
-          "active_days": 21,
-          "lead_category": "女生新书榜",
-          "categories": [
-            "女生新书榜",
-            "女生大热榜",
-            "女生完结榜",
-            "女生收藏榜"
-          ]
         }
       ],
       "hot_types": [
         {
           "name": "男生大热榜",
-          "score": 712000,
-          "new_count": 3,
-          "dropped_count": 3,
+          "score": 645000,
+          "new_count": 4,
+          "dropped_count": 4,
           "read_count": 21,
-          "read_growth_total": 712000.0,
-          "active_days": 7
-        },
-        {
-          "name": "女生新书榜",
-          "score": 403000,
-          "new_count": 9,
-          "dropped_count": 9,
-          "read_count": 21,
-          "read_growth_total": 403000.0,
+          "read_growth_total": 645000.0,
           "active_days": 7
         },
         {
           "name": "女生大热榜",
-          "score": 373000,
-          "new_count": 6,
-          "dropped_count": 6,
+          "score": 606000,
+          "new_count": 8,
+          "dropped_count": 8,
           "read_count": 21,
-          "read_growth_total": 373000.0,
+          "read_growth_total": 606000.0,
+          "active_days": 7
+        },
+        {
+          "name": "女生新书榜",
+          "score": 421000,
+          "new_count": 10,
+          "dropped_count": 10,
+          "read_count": 21,
+          "read_growth_total": 421000.0,
           "active_days": 7
         },
         {
           "name": "男生新书榜",
-          "score": 292000,
-          "new_count": 11,
-          "dropped_count": 11,
+          "score": 290000,
+          "new_count": 14,
+          "dropped_count": 14,
           "read_count": 21,
-          "read_growth_total": 292000.0,
+          "read_growth_total": 290000.0,
           "active_days": 7
         },
         {
           "name": "女生完结榜",
           "score": 138000,
-          "new_count": 5,
-          "dropped_count": 5,
+          "new_count": 4,
+          "dropped_count": 4,
           "read_count": 21,
           "read_growth_total": 138000.0,
           "active_days": 7
         },
         {
           "name": "男生完结榜",
-          "score": 81000,
+          "score": 79000,
           "new_count": 3,
           "dropped_count": 3,
           "read_count": 21,
-          "read_growth_total": 81000.0,
+          "read_growth_total": 79000.0,
           "active_days": 7
         }
       ],
       "hot_themes": [
         {
-          "name": "穿越",
-          "count": 6,
-          "category_count": 2
-        },
-        {
           "name": "重生",
-          "count": 5,
+          "count": 7,
           "category_count": 4
         },
         {
           "name": "甜宠",
-          "count": 3,
+          "count": 4,
           "category_count": 3
         },
         {
+          "name": "穿越",
+          "count": 4,
+          "category_count": 2
+        },
+        {
+          "name": "追妻",
+          "count": 4,
+          "category_count": 2
+        },
+        {
           "name": "长生",
-          "count": 3,
+          "count": 4,
           "category_count": 1
         },
         {
           "name": "豪门",
+          "count": 3,
+          "category_count": 3
+        },
+        {
+          "name": "系统",
+          "count": 3,
+          "category_count": 1
+        },
+        {
+          "name": "先婚后爱",
+          "count": 3,
+          "category_count": 1
+        },
+        {
+          "name": "战神",
+          "count": 2,
+          "category_count": 2
+        },
+        {
+          "name": "打脸",
           "count": 2,
           "category_count": 2
         },
@@ -129,42 +154,17 @@
           "category_count": 2
         },
         {
-          "name": "系统",
+          "name": "年代",
           "count": 2,
-          "category_count": 1
+          "category_count": 2
         },
         {
-          "name": "先婚后爱",
-          "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "战神",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "打脸",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "团宠",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "追妻",
+          "name": "马甲",
           "count": 1,
           "category_count": 1
         },
         {
           "name": "嫡女",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "年代",
           "count": 1,
           "category_count": 1
         }
@@ -173,16 +173,16 @@
     "14": {
       "period": "近 14 日",
       "source": "rule",
-      "summary": "近 14 日里，女生榜单、男生榜单 的阅读增长更强，具体分类以 男生大热榜、女生大热榜、女生新书榜 的新增热度更集中；新书题材上 穿越、重生、系统、甜宠、长生、总裁 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
-      "fallback_summary": "近 14 日里，女生榜单、男生榜单 的阅读增长更强，具体分类以 男生大热榜、女生大热榜、女生新书榜 的新增热度更集中；新书题材上 穿越、重生、系统、甜宠、长生、总裁 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
+      "summary": "近 14 日里，女生榜单、男生榜单 的阅读增长更强，具体分类以 女生大热榜、男生大热榜、女生新书榜 的新增热度更集中；新书题材上 重生、穿越、系统、甜宠、战神、追妻 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
+      "fallback_summary": "近 14 日里，女生榜单、男生榜单 的阅读增长更强，具体分类以 女生大热榜、男生大热榜、女生新书榜 的新增热度更集中；新书题材上 重生、穿越、系统、甜宠、战神、追妻 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
       "hot_genres": [
         {
           "name": "女生榜单",
-          "score": 1908000,
-          "new_count": 35,
-          "dropped_count": 35,
+          "score": 2143000,
+          "new_count": 36,
+          "dropped_count": 36,
           "read_count": 126,
-          "read_growth_total": 1908000.0,
+          "read_growth_total": 2143000.0,
           "active_days": 42,
           "lead_category": "女生大热榜",
           "categories": [
@@ -194,11 +194,11 @@
         },
         {
           "name": "男生榜单",
-          "score": 1807000,
-          "new_count": 36,
-          "dropped_count": 36,
+          "score": 1797000,
+          "new_count": 39,
+          "dropped_count": 39,
           "read_count": 126,
-          "read_growth_total": 1807000.0,
+          "read_growth_total": 1797000.0,
           "active_days": 42,
           "lead_category": "男生大热榜",
           "categories": [
@@ -211,80 +211,95 @@
       ],
       "hot_types": [
         {
-          "name": "男生大热榜",
-          "score": 1110000,
-          "new_count": 4,
-          "dropped_count": 4,
+          "name": "女生大热榜",
+          "score": 1151000,
+          "new_count": 9,
+          "dropped_count": 9,
           "read_count": 42,
-          "read_growth_total": 1110000.0,
+          "read_growth_total": 1151000.0,
           "active_days": 14
         },
         {
-          "name": "女生大热榜",
-          "score": 942000,
-          "new_count": 7,
-          "dropped_count": 7,
+          "name": "男生大热榜",
+          "score": 1058000,
+          "new_count": 5,
+          "dropped_count": 5,
           "read_count": 42,
-          "read_growth_total": 942000.0,
+          "read_growth_total": 1058000.0,
           "active_days": 14
         },
         {
           "name": "女生新书榜",
-          "score": 669000,
+          "score": 704000,
           "new_count": 13,
           "dropped_count": 13,
           "read_count": 42,
-          "read_growth_total": 669000.0,
+          "read_growth_total": 704000.0,
           "active_days": 14
         },
         {
           "name": "男生新书榜",
-          "score": 508000,
-          "new_count": 22,
-          "dropped_count": 22,
+          "score": 567000,
+          "new_count": 24,
+          "dropped_count": 24,
           "read_count": 42,
-          "read_growth_total": 508000.0,
+          "read_growth_total": 567000.0,
           "active_days": 14
         },
         {
           "name": "女生完结榜",
-          "score": 297000,
-          "new_count": 15,
-          "dropped_count": 15,
+          "score": 288000,
+          "new_count": 14,
+          "dropped_count": 14,
           "read_count": 42,
-          "read_growth_total": 297000.0,
+          "read_growth_total": 288000.0,
           "active_days": 14
         },
         {
           "name": "男生完结榜",
-          "score": 189000,
+          "score": 172000,
           "new_count": 10,
           "dropped_count": 10,
           "read_count": 42,
-          "read_growth_total": 189000.0,
+          "read_growth_total": 172000.0,
           "active_days": 14
         }
       ],
       "hot_themes": [
         {
-          "name": "穿越",
-          "count": 12,
-          "category_count": 4
-        },
-        {
           "name": "重生",
-          "count": 9,
+          "count": 11,
           "category_count": 5
         },
         {
+          "name": "穿越",
+          "count": 10,
+          "category_count": 4
+        },
+        {
           "name": "系统",
-          "count": 5,
+          "count": 6,
           "category_count": 1
         },
         {
           "name": "甜宠",
-          "count": 4,
+          "count": 5,
           "category_count": 3
+        },
+        {
+          "name": "战神",
+          "count": 4,
+          "category_count": 2
+        },
+        {
+          "name": "追妻",
+          "count": 4,
+          "category_count": 2
+        },
+        {
+          "name": "年代",
+          "count": 4,
+          "category_count": 2
         },
         {
           "name": "长生",
@@ -292,14 +307,24 @@
           "category_count": 1
         },
         {
+          "name": "豪门",
+          "count": 3,
+          "category_count": 3
+        },
+        {
+          "name": "打脸",
+          "count": 3,
+          "category_count": 2
+        },
+        {
           "name": "总裁",
           "count": 3,
           "category_count": 2
         },
         {
-          "name": "豪门",
-          "count": 2,
-          "category_count": 2
+          "name": "先婚后爱",
+          "count": 3,
+          "category_count": 1
         },
         {
           "name": "七零",
@@ -307,32 +332,7 @@
           "category_count": 2
         },
         {
-          "name": "战神",
-          "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "打脸",
-          "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "先婚后爱",
-          "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "年代",
-          "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "修真",
-          "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "团宠",
+          "name": "马甲",
           "count": 1,
           "category_count": 1
         }
@@ -341,16 +341,16 @@
     "30": {
       "period": "近 30 日",
       "source": "rule",
-      "summary": "近 30 日里，女生榜单、男生榜单 的阅读增长更强，具体分类以 女生大热榜、男生大热榜、女生新书榜 的新增热度更集中；新书题材上 穿越、重生、总裁、系统、甜宠、七零 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
-      "fallback_summary": "近 30 日里，女生榜单、男生榜单 的阅读增长更强，具体分类以 女生大热榜、男生大热榜、女生新书榜 的新增热度更集中；新书题材上 穿越、重生、总裁、系统、甜宠、七零 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
+      "summary": "近 30 日里，女生榜单、男生榜单 的阅读增长更强，具体分类以 女生大热榜、男生大热榜、女生新书榜 的新增热度更集中；新书题材上 穿越、重生、总裁、系统、甜宠、豪门 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
+      "fallback_summary": "近 30 日里，女生榜单、男生榜单 的阅读增长更强，具体分类以 女生大热榜、男生大热榜、女生新书榜 的新增热度更集中；新书题材上 穿越、重生、总裁、系统、甜宠、豪门 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
       "hot_genres": [
         {
           "name": "女生榜单",
-          "score": 4951000,
-          "new_count": 86,
-          "dropped_count": 86,
+          "score": 5132000,
+          "new_count": 85,
+          "dropped_count": 85,
           "read_count": 270,
-          "read_growth_total": 4951000.0,
+          "read_growth_total": 5132000.0,
           "active_days": 90,
           "lead_category": "女生大热榜",
           "categories": [
@@ -362,11 +362,11 @@
         },
         {
           "name": "男生榜单",
-          "score": 4004000,
-          "new_count": 92,
-          "dropped_count": 92,
+          "score": 4082000,
+          "new_count": 95,
+          "dropped_count": 95,
           "read_count": 270,
-          "read_growth_total": 4004000.0,
+          "read_growth_total": 4082000.0,
           "active_days": 90,
           "lead_category": "男生大热榜",
           "categories": [
@@ -380,68 +380,68 @@
       "hot_types": [
         {
           "name": "女生大热榜",
-          "score": 2604000,
-          "new_count": 19,
-          "dropped_count": 19,
+          "score": 2831000,
+          "new_count": 20,
+          "dropped_count": 20,
           "read_count": 90,
-          "read_growth_total": 2604000.0,
+          "read_growth_total": 2831000.0,
           "active_days": 30
         },
         {
           "name": "男生大热榜",
-          "score": 2185000,
-          "new_count": 10,
-          "dropped_count": 10,
+          "score": 2227000,
+          "new_count": 11,
+          "dropped_count": 11,
           "read_count": 90,
-          "read_growth_total": 2185000.0,
+          "read_growth_total": 2227000.0,
           "active_days": 30
         },
         {
           "name": "女生新书榜",
-          "score": 1699000,
-          "new_count": 37,
-          "dropped_count": 37,
+          "score": 1658000,
+          "new_count": 36,
+          "dropped_count": 36,
           "read_count": 90,
-          "read_growth_total": 1699000.0,
+          "read_growth_total": 1658000.0,
           "active_days": 30
         },
         {
           "name": "男生新书榜",
-          "score": 1274000,
-          "new_count": 61,
-          "dropped_count": 61,
+          "score": 1339000,
+          "new_count": 62,
+          "dropped_count": 62,
           "read_count": 90,
-          "read_growth_total": 1274000.0,
+          "read_growth_total": 1339000.0,
           "active_days": 30
         },
         {
           "name": "女生完结榜",
-          "score": 648000,
-          "new_count": 30,
-          "dropped_count": 30,
+          "score": 643000,
+          "new_count": 29,
+          "dropped_count": 29,
           "read_count": 90,
-          "read_growth_total": 648000.0,
+          "read_growth_total": 643000.0,
           "active_days": 30
         },
         {
           "name": "男生完结榜",
-          "score": 545000,
-          "new_count": 21,
-          "dropped_count": 21,
+          "score": 516000,
+          "new_count": 22,
+          "dropped_count": 22,
           "read_count": 90,
-          "read_growth_total": 545000.0,
+          "read_growth_total": 516000.0,
           "active_days": 30
         }
       ],
       "hot_themes": [
         {
           "name": "穿越",
-          "count": 22,
+          "count": 19,
           "category_count": 4
         },
         {
           "name": "重生",
-          "count": 15,
+          "count": 16,
           "category_count": 5
         },
         {
@@ -456,21 +456,31 @@
         },
         {
           "name": "甜宠",
+          "count": 9,
+          "category_count": 3
+        },
+        {
+          "name": "豪门",
           "count": 8,
           "category_count": 3
         },
         {
           "name": "七零",
-          "count": 8,
-          "category_count": 3
-        },
-        {
-          "name": "豪门",
-          "count": 6,
+          "count": 7,
           "category_count": 3
         },
         {
           "name": "长生",
+          "count": 6,
+          "category_count": 2
+        },
+        {
+          "name": "年代",
+          "count": 5,
+          "category_count": 3
+        },
+        {
+          "name": "战神",
           "count": 5,
           "category_count": 2
         },
@@ -480,23 +490,13 @@
           "category_count": 2
         },
         {
-          "name": "先婚后爱",
+          "name": "追妻",
           "count": 4,
-          "category_count": 1
-        },
-        {
-          "name": "年代",
-          "count": 3,
           "category_count": 2
         },
         {
-          "name": "战神",
-          "count": 3,
-          "category_count": 1
-        },
-        {
-          "name": "嫡女",
-          "count": 3,
+          "name": "先婚后爱",
+          "count": 4,
           "category_count": 1
         },
         {
@@ -514,12 +514,12 @@
       "hot_genres": [
         {
           "name": "女生榜单",
-          "score": 24565000,
-          "new_count": 392,
-          "dropped_count": 392,
-          "read_count": 1098,
-          "read_growth_total": 24565000.0,
-          "active_days": 366,
+          "score": 24899000,
+          "new_count": 395,
+          "dropped_count": 395,
+          "read_count": 1107,
+          "read_growth_total": 24899000.0,
+          "active_days": 369,
           "lead_category": "女生大热榜",
           "categories": [
             "女生新书榜",
@@ -530,12 +530,12 @@
         },
         {
           "name": "男生榜单",
-          "score": 14586000,
-          "new_count": 410,
-          "dropped_count": 410,
-          "read_count": 1098,
-          "read_growth_total": 14586000.0,
-          "active_days": 366,
+          "score": 14727000,
+          "new_count": 416,
+          "dropped_count": 416,
+          "read_count": 1107,
+          "read_growth_total": 14727000.0,
+          "active_days": 369,
           "lead_category": "男生大热榜",
           "categories": [
             "男生新书榜",
@@ -548,68 +548,68 @@
       "hot_types": [
         {
           "name": "女生大热榜",
-          "score": 12791000,
-          "new_count": 67,
-          "dropped_count": 67,
-          "read_count": 366,
-          "read_growth_total": 12791000.0,
-          "active_days": 122
+          "score": 13048000,
+          "new_count": 69,
+          "dropped_count": 69,
+          "read_count": 369,
+          "read_growth_total": 13048000.0,
+          "active_days": 123
         },
         {
           "name": "男生大热榜",
-          "score": 8591000,
-          "new_count": 59,
-          "dropped_count": 59,
-          "read_count": 366,
-          "read_growth_total": 8591000.0,
-          "active_days": 122
+          "score": 8649000,
+          "new_count": 60,
+          "dropped_count": 60,
+          "read_count": 369,
+          "read_growth_total": 8649000.0,
+          "active_days": 123
         },
         {
           "name": "女生新书榜",
-          "score": 7386000,
-          "new_count": 185,
-          "dropped_count": 185,
-          "read_count": 366,
-          "read_growth_total": 7386000.0,
-          "active_days": 122
+          "score": 7449000,
+          "new_count": 186,
+          "dropped_count": 186,
+          "read_count": 369,
+          "read_growth_total": 7449000.0,
+          "active_days": 123
         },
         {
           "name": "女生完结榜",
-          "score": 4388000,
+          "score": 4402000,
           "new_count": 140,
           "dropped_count": 140,
-          "read_count": 366,
-          "read_growth_total": 4388000.0,
-          "active_days": 122
+          "read_count": 369,
+          "read_growth_total": 4402000.0,
+          "active_days": 123
         },
         {
           "name": "男生新书榜",
-          "score": 3465000,
-          "new_count": 244,
-          "dropped_count": 244,
-          "read_count": 366,
-          "read_growth_total": 3465000.0,
-          "active_days": 122
+          "score": 3551000,
+          "new_count": 248,
+          "dropped_count": 248,
+          "read_count": 369,
+          "read_growth_total": 3551000.0,
+          "active_days": 123
         },
         {
           "name": "男生完结榜",
-          "score": 2530000,
-          "new_count": 107,
-          "dropped_count": 107,
-          "read_count": 366,
-          "read_growth_total": 2530000.0,
-          "active_days": 122
+          "score": 2527000,
+          "new_count": 108,
+          "dropped_count": 108,
+          "read_count": 369,
+          "read_growth_total": 2527000.0,
+          "active_days": 123
         }
       ],
       "hot_themes": [
         {
           "name": "重生",
-          "count": 70,
+          "count": 72,
           "category_count": 5
         },
         {
           "name": "穿越",
-          "count": 40,
+          "count": 34,
           "category_count": 6
         },
         {
@@ -619,23 +619,28 @@
         },
         {
           "name": "总裁",
-          "count": 27,
+          "count": 28,
           "category_count": 3
         },
         {
           "name": "长生",
-          "count": 19,
+          "count": 20,
           "category_count": 2
         },
         {
           "name": "甜宠",
-          "count": 16,
+          "count": 17,
           "category_count": 3
         },
         {
           "name": "系统",
-          "count": 13,
+          "count": 15,
           "category_count": 3
+        },
+        {
+          "name": "战神",
+          "count": 14,
+          "category_count": 4
         },
         {
           "name": "嫡女",
@@ -643,9 +648,19 @@
           "category_count": 3
         },
         {
-          "name": "战神",
-          "count": 12,
-          "category_count": 3
+          "name": "年代",
+          "count": 10,
+          "category_count": 5
+        },
+        {
+          "name": "豪门",
+          "count": 10,
+          "category_count": 4
+        },
+        {
+          "name": "先婚后爱",
+          "count": 10,
+          "category_count": 2
         },
         {
           "name": "兵王",
@@ -653,24 +668,9 @@
           "category_count": 4
         },
         {
-          "name": "闪婚",
+          "name": "打脸",
           "count": 9,
           "category_count": 3
-        },
-        {
-          "name": "先婚后爱",
-          "count": 9,
-          "category_count": 2
-        },
-        {
-          "name": "豪门",
-          "count": 8,
-          "category_count": 4
-        },
-        {
-          "name": "年代",
-          "count": 8,
-          "category_count": 4
         }
       ]
     }
